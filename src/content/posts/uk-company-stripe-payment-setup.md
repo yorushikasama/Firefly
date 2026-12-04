@@ -1107,5 +1107,3 @@ Wise 用来承接 Stripe 收进来的钱。开户全程线上，不需要去英�
 | CT600 | 企业所得税申报表，每年提交 |
 | Sort code | 英国银行分类代码，与账号一起用于收款 |
 | Model articles of association | 公司章程范本，一人公司直接用范本即可 |
-
-> 本文整理自 [NodeLoc 原帖](https://www.nodeloc.com/t/108111)，作者 Cunningham520。206 步实拍截图已镜像至图床；原帖另附整合版 PDF（13.9 MB），未随本文迁移，需要可前往原帖获取。具体政策与费用请以各平台最新页面为准。
